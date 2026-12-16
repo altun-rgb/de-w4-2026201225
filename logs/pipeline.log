@@ -19,3 +19,12 @@
 2026-12-17 00:14:50,424 INFO extract GET date=2026-11-03 page=4 status=200
 2026-12-17 00:14:50,426 INFO extract GET date=2026-11-03 page=5 status=200
 2026-12-17 00:14:50,426 INFO extract EXTRACT_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 00:29:36,102 INFO extract START extract date=2026-11-03 MAX_RETRIES=5 BASE_DELAY=0.50 JITTER=0.50
+2026-12-17 00:29:36,104 INFO extract GET date=2026-11-03 page=1 attempt=1 status=200
+2026-12-17 00:29:36,105 INFO extract GET date=2026-11-03 page=2 attempt=1 status=200
+2026-12-17 00:29:36,106 INFO extract GET date=2026-11-03 page=3 attempt=1 status=429
+2026-12-17 00:29:36,106 WARNING extract RETRY date=2026-11-03 page=3 status=429 attempt=1/5 wait=2.00s
+2026-12-17 00:29:38,108 INFO extract GET date=2026-11-03 page=3 attempt=2 status=200
+2026-12-17 00:29:38,112 INFO extract GET date=2026-11-03 page=4 attempt=1 status=200
+2026-12-17 00:29:38,113 INFO extract GET date=2026-11-03 page=5 attempt=1 status=200
+2026-12-17 00:29:38,113 INFO extract EXTRACT_DONE date=2026-11-03 pages=5 rows=96
