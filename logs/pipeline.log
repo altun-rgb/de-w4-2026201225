@@ -82,3 +82,92 @@
 2026-12-17 00:38:35,446 INFO transform GOLD_DONE date=2026-11-03 rows=4
 2026-12-17 00:38:35,475 INFO load LOAD_DONE date=2026-11-03 day_rows=4 total_rows=8
 2026-12-17 00:38:35,475 INFO pipeline PIPELINE_DONE date=2026-11-03 total_rows=8
+2026-12-17 01:15:48,408 INFO extract GET date=2026-11-01 page=1 attempt=1 status=503
+2026-12-17 01:15:48,408 WARNING extract RETRY date=2026-11-01 page=1 status=503 attempt=1/5 wait=0.86s
+2026-12-17 01:15:48,414 INFO extract GET date=2026-11-02 page=1 attempt=1 status=429
+2026-12-17 01:15:48,414 WARNING extract RETRY date=2026-11-02 page=1 status=429 attempt=1/5 wait=2.00s
+2026-12-17 01:15:48,431 INFO extract GET date=2026-11-04 page=1 attempt=1 status=429
+2026-12-17 01:15:48,432 WARNING extract RETRY date=2026-11-04 page=1 status=429 attempt=1/5 wait=2.00s
+2026-12-17 01:15:48,443 INFO extract GET date=2026-11-05 page=1 attempt=1 status=200
+2026-12-17 01:15:48,444 INFO extract GET date=2026-11-05 page=2 attempt=1 status=200
+2026-12-17 01:15:48,445 INFO extract GET date=2026-11-05 page=3 attempt=1 status=200
+2026-12-17 01:15:48,447 INFO extract GET date=2026-11-05 page=4 attempt=1 status=200
+2026-12-17 01:15:48,448 INFO extract GET date=2026-11-05 page=5 attempt=1 status=200
+2026-12-17 01:15:48,448 INFO extract EXTRACT_DONE date=2026-11-05 pages=5 rows=96
+2026-12-17 01:15:48,458 INFO extract GET date=2026-11-03 page=1 attempt=1 status=200
+2026-12-17 01:15:48,459 INFO extract GET date=2026-11-03 page=2 attempt=1 status=503
+2026-12-17 01:15:48,459 WARNING extract RETRY date=2026-11-03 page=2 status=503 attempt=1/5 wait=0.99s
+2026-12-17 01:15:48,668 INFO extract GET date=2026-11-07 page=1 attempt=1 status=503
+2026-12-17 01:15:48,669 WARNING extract RETRY date=2026-11-07 page=1 status=503 attempt=1/5 wait=0.77s
+2026-12-17 01:15:48,803 INFO extract GET date=2026-11-06 page=1 attempt=1 status=503
+2026-12-17 01:15:48,803 WARNING extract RETRY date=2026-11-06 page=1 status=503 attempt=1/5 wait=0.63s
+2026-12-17 01:15:49,271 INFO extract GET date=2026-11-01 page=1 attempt=2 status=200
+2026-12-17 01:15:49,273 INFO extract GET date=2026-11-01 page=2 attempt=1 status=200
+2026-12-17 01:15:49,274 INFO extract GET date=2026-11-01 page=3 attempt=1 status=503
+2026-12-17 01:15:49,274 WARNING extract RETRY date=2026-11-01 page=3 status=503 attempt=1/5 wait=0.67s
+2026-12-17 01:15:49,438 INFO extract GET date=2026-11-06 page=1 attempt=2 status=200
+2026-12-17 01:15:49,439 INFO extract GET date=2026-11-06 page=2 attempt=1 status=200
+2026-12-17 01:15:49,440 INFO extract GET date=2026-11-06 page=3 attempt=1 status=200
+2026-12-17 01:15:49,441 INFO extract GET date=2026-11-07 page=1 attempt=2 status=200
+2026-12-17 01:15:49,441 INFO extract GET date=2026-11-06 page=4 attempt=1 status=200
+2026-12-17 01:15:49,442 INFO extract GET date=2026-11-07 page=2 attempt=1 status=200
+2026-12-17 01:15:49,442 INFO extract GET date=2026-11-06 page=5 attempt=1 status=200
+2026-12-17 01:15:49,443 INFO extract EXTRACT_DONE date=2026-11-06 pages=5 rows=96
+2026-12-17 01:15:49,443 INFO extract GET date=2026-11-07 page=3 attempt=1 status=503
+2026-12-17 01:15:49,443 WARNING extract RETRY date=2026-11-07 page=3 status=503 attempt=1/5 wait=0.91s
+2026-12-17 01:15:49,453 INFO extract GET date=2026-11-03 page=2 attempt=2 status=200
+2026-12-17 01:15:49,454 INFO extract GET date=2026-11-03 page=3 attempt=1 status=503
+2026-12-17 01:15:49,454 WARNING extract RETRY date=2026-11-03 page=3 status=503 attempt=1/5 wait=0.98s
+2026-12-17 01:15:49,948 INFO extract GET date=2026-11-01 page=3 attempt=2 status=200
+2026-12-17 01:15:49,950 INFO extract GET date=2026-11-01 page=4 attempt=1 status=200
+2026-12-17 01:15:49,951 INFO extract GET date=2026-11-01 page=5 attempt=1 status=200
+2026-12-17 01:15:49,951 INFO extract EXTRACT_DONE date=2026-11-01 pages=5 rows=96
+2026-12-17 01:15:50,103 INFO transform SILVER_DONE date=2026-11-05 pages=5 rows=96
+2026-12-17 01:15:50,110 INFO transform GOLD_DONE date=2026-11-05 rows=4
+2026-12-17 01:15:50,351 INFO extract GET date=2026-11-07 page=3 attempt=2 status=503
+2026-12-17 01:15:50,351 WARNING extract RETRY date=2026-11-07 page=3 status=503 attempt=2/5 wait=1.16s
+2026-12-17 01:15:50,417 INFO extract GET date=2026-11-02 page=1 attempt=2 status=200
+2026-12-17 01:15:50,418 INFO extract GET date=2026-11-02 page=2 attempt=1 status=200
+2026-12-17 01:15:50,420 INFO extract GET date=2026-11-02 page=3 attempt=1 status=200
+2026-12-17 01:15:50,421 INFO extract GET date=2026-11-02 page=4 attempt=1 status=200
+2026-12-17 01:15:50,422 INFO extract GET date=2026-11-02 page=5 attempt=1 status=503
+2026-12-17 01:15:50,422 WARNING extract RETRY date=2026-11-02 page=5 status=503 attempt=1/5 wait=0.73s
+2026-12-17 01:15:50,433 INFO extract GET date=2026-11-03 page=3 attempt=2 status=200
+2026-12-17 01:15:50,434 INFO extract GET date=2026-11-04 page=1 attempt=2 status=200
+2026-12-17 01:15:50,434 INFO extract GET date=2026-11-03 page=4 attempt=1 status=200
+2026-12-17 01:15:50,435 INFO extract GET date=2026-11-04 page=2 attempt=1 status=200
+2026-12-17 01:15:50,436 INFO extract GET date=2026-11-03 page=5 attempt=1 status=200
+2026-12-17 01:15:50,436 INFO extract EXTRACT_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 01:15:50,436 INFO extract GET date=2026-11-04 page=3 attempt=1 status=503
+2026-12-17 01:15:50,436 WARNING extract RETRY date=2026-11-04 page=3 status=503 attempt=1/5 wait=0.66s
+2026-12-17 01:15:50,775 INFO load LOAD_DONE date=2026-11-05 day_rows=4 total_rows=12
+2026-12-17 01:15:51,090 INFO transform SILVER_DONE date=2026-11-01 pages=5 rows=96
+2026-12-17 01:15:51,097 INFO extract GET date=2026-11-04 page=3 attempt=2 status=200
+2026-12-17 01:15:51,098 INFO transform GOLD_DONE date=2026-11-01 rows=4
+2026-12-17 01:15:51,099 INFO extract GET date=2026-11-04 page=4 attempt=1 status=200
+2026-12-17 01:15:51,100 INFO extract GET date=2026-11-04 page=5 attempt=1 status=429
+2026-12-17 01:15:51,100 WARNING extract RETRY date=2026-11-04 page=5 status=429 attempt=1/5 wait=2.00s
+2026-12-17 01:15:51,106 INFO transform SILVER_DONE date=2026-11-06 pages=5 rows=96
+2026-12-17 01:15:51,113 INFO transform GOLD_DONE date=2026-11-06 rows=4
+2026-12-17 01:15:51,153 INFO extract GET date=2026-11-02 page=5 attempt=2 status=200
+2026-12-17 01:15:51,154 INFO extract EXTRACT_DONE date=2026-11-02 pages=5 rows=96
+2026-12-17 01:15:51,514 INFO extract GET date=2026-11-07 page=3 attempt=3 status=200
+2026-12-17 01:15:51,516 INFO extract GET date=2026-11-07 page=4 attempt=1 status=200
+2026-12-17 01:15:51,518 INFO extract GET date=2026-11-07 page=5 attempt=1 status=200
+2026-12-17 01:15:51,518 INFO extract EXTRACT_DONE date=2026-11-07 pages=5 rows=96
+2026-12-17 01:15:51,872 INFO transform SILVER_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 01:15:51,880 INFO transform GOLD_DONE date=2026-11-03 rows=4
+2026-12-17 01:15:51,886 INFO transform SILVER_DONE date=2026-11-02 pages=5 rows=96
+2026-12-17 01:15:51,894 INFO transform GOLD_DONE date=2026-11-02 rows=4
+2026-12-17 01:15:51,995 INFO load LOAD_DONE date=2026-11-06 day_rows=4 total_rows=16
+2026-12-17 01:15:52,539 INFO transform SILVER_DONE date=2026-11-07 pages=5 rows=96
+2026-12-17 01:15:52,547 INFO load LOAD_DONE date=2026-11-03 day_rows=4 total_rows=16
+2026-12-17 01:15:52,547 INFO transform GOLD_DONE date=2026-11-07 rows=4
+2026-12-17 01:15:52,618 INFO load LOAD_DONE date=2026-11-02 day_rows=4 total_rows=20
+2026-12-17 01:15:53,103 INFO extract GET date=2026-11-04 page=5 attempt=2 status=200
+2026-12-17 01:15:53,104 INFO extract EXTRACT_DONE date=2026-11-04 pages=5 rows=96
+2026-12-17 01:15:53,716 INFO transform SILVER_DONE date=2026-11-04 pages=5 rows=96
+2026-12-17 01:15:53,723 INFO transform GOLD_DONE date=2026-11-04 rows=4
+2026-12-17 01:15:53,738 INFO load LOAD_DONE date=2026-11-07 day_rows=4 total_rows=24
+2026-12-17 01:15:54,734 INFO load LOAD_DONE date=2026-11-04 day_rows=4 total_rows=24
+2026-12-17 01:16:22,543 INFO load LOAD_DONE date=2026-11-01 day_rows=4 total_rows=28

@@ -34,13 +34,23 @@ log = logging.getLogger("extract")
 
 
 def setup_logging():
-    """Write log lines both to the screen and to logs/pipeline.log (appending)."""
+    """Write log lines to logs/pipeline.log (appending), and to the screen when run by hand.
+
+    Handlers are added only once, so this is safe to call from every script and from
+    Airflow tasks (Airflow already shows our log lines in its own task log).
+    """
     LOG_FILE.parent.mkdir(exist_ok=True)
-    logging.basicConfig(
-        level=logging.INFO,
-        format="%(asctime)s %(levelname)s %(name)s %(message)s",
-        handlers=[logging.FileHandler(LOG_FILE, encoding="utf-8"), logging.StreamHandler()],
-    )
+    root = logging.getLogger()
+    root.setLevel(logging.INFO)
+    fmt = logging.Formatter("%(asctime)s %(levelname)s %(name)s %(message)s")
+    if not root.handlers:                                  # plain `python src/...` run
+        screen = logging.StreamHandler()
+        screen.setFormatter(fmt)
+        root.addHandler(screen)
+    if not any(getattr(h, "baseFilename", None) == str(LOG_FILE) for h in root.handlers):
+        fh = logging.FileHandler(LOG_FILE, encoding="utf-8")
+        fh.setFormatter(fmt)
+        root.addHandler(fh)
 
 
 def backoff_wait(attempt, retry_after=None):
