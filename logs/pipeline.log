@@ -30,3 +30,14 @@
 2026-12-17 00:29:38,113 INFO extract EXTRACT_DONE date=2026-11-03 pages=5 rows=96
 2026-12-17 00:30:59,188 INFO transform SILVER_DONE date=2026-11-03 pages=5 rows=96
 2026-12-17 00:30:59,195 INFO transform GOLD_DONE date=2026-11-03 rows=4
+2026-12-17 00:36:58,788 INFO pipeline PIPELINE_START date=2026-11-03
+2026-12-17 00:36:58,790 INFO extract GET date=2026-11-03 page=1 attempt=1 status=200
+2026-12-17 00:36:58,791 INFO extract GET date=2026-11-03 page=2 attempt=1 status=200
+2026-12-17 00:36:58,792 INFO extract GET date=2026-11-03 page=3 attempt=1 status=200
+2026-12-17 00:36:58,793 INFO extract GET date=2026-11-03 page=4 attempt=1 status=200
+2026-12-17 00:36:58,795 INFO extract GET date=2026-11-03 page=5 attempt=1 status=200
+2026-12-17 00:36:58,795 INFO extract EXTRACT_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 00:36:58,808 INFO transform SILVER_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 00:36:58,814 INFO transform GOLD_DONE date=2026-11-03 rows=4
+2026-12-17 00:36:58,849 INFO load LOAD_DONE date=2026-11-03 day_rows=4 total_rows=4
+2026-12-17 00:36:58,849 INFO pipeline PIPELINE_DONE date=2026-11-03 total_rows=4
