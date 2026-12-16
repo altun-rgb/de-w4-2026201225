@@ -28,3 +28,5 @@
 2026-12-17 00:29:38,112 INFO extract GET date=2026-11-03 page=4 attempt=1 status=200
 2026-12-17 00:29:38,113 INFO extract GET date=2026-11-03 page=5 attempt=1 status=200
 2026-12-17 00:29:38,113 INFO extract EXTRACT_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 00:30:59,188 INFO transform SILVER_DONE date=2026-11-03 pages=5 rows=96
+2026-12-17 00:30:59,195 INFO transform GOLD_DONE date=2026-11-03 rows=4
